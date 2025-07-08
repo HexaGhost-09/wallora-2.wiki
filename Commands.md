@@ -4,19 +4,19 @@ flutter build apk --release
 
 flutter doctor
 
-gh release create v1.1.2 build/app/outputs/flutter-apk/app-release.apk --title "Version 1.1.2" --notes "Added Bottom bar"
+gh release create v1.1.3 build/app/outputs/flutter-apk/app-release.apk --title "Version 1.1.3" --notes "UI changes"
 
 flutter clean
 flutter pub get
 flutter build apk --release --split-per-abi
 
-gh release upload v1.1.2 \
+gh release upload v1.1.3 \
 build/app/outputs/flutter-apk/app-arm64-v8a-release.apk \
 build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk \
 build/app/outputs/flutter-apk/app-x86_64-release.apk
 
 git add .
-git commit -m "flutter doctor fix"
+git commit -m "v1.1.3"
 git push origin main
 
 ../flutter/bin/flutter pub add change_app_package_name
