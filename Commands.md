@@ -4,7 +4,7 @@ flutter build apk --release
 
 flutter doctor
 
-gh release create v1.1.0 build/app/outputs/flutter-apk/app-release.apk --title "Version 1.1.0" --notes "Added back button for preview of wallpaper page"
+gh release create v1.1.1 build/app/outputs/flutter-apk/app-release.apk --title "Version 1.1.1" --notes "Added api for wallpapers"
 
 flutter clean
 flutter pub get
